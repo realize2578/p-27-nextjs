@@ -21,6 +21,11 @@ export default function Home() {
     }, []);
 
     return (
+        // 로딩중
+
+        // 로딩 후
+        posts.length > 0 ? 
+        <div>로딩중</div> :
         <ul>
             {posts.map((post) => (
                 <li key={post.id} className="p-2">
